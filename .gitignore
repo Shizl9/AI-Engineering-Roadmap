@@ -1,0 +1,16 @@
+# Virtual Environment
+.venv/
+
+# Original Course Repository
+ai-engineering-from-scratch/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment Variables and Secrets
+.env
+.env.*
+
+# VS Code Settings
+.vscode/
